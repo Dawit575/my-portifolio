@@ -1,0 +1,120 @@
+
+.contact {
+width: 100%;
+min-height: 100vh;
+padding: 60px 10%;
+background: #0f172a; 
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.contactTitle {
+text-align: center;
+margin-bottom: 50px;
+}
+
+.contactTitle h1 {
+font-size: 42px;
+font-weight: bold;
+color: #38bdf8;
+}
+
+
+.contactBody {
+width: 85%;
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 50px;
+align-items: start;
+}
+
+
+.contacTLeft h1 {
+font-size: 32px;
+margin-bottom: 15px;
+color: #f1f5f9;
+}
+
+.contacTLeft p {
+font-size: 16px;
+line-height: 1.6;
+margin-bottom: 25px;
+color: #cbd5f5;
+}
+
+.contacTLeft ul {
+list-style: none;
+padding: 0;
+}
+
+.contacTLeft ul li {
+margin-bottom: 12px;
+font-size: 16px;
+}
+
+.contacTLeft ul li span {
+font-weight: bold;
+color: #38bdf8;
+}
+
+
+.contactRight {
+display: flex;
+flex-direction: column;
+}
+
+.contactRight label {
+margin-top: 15px;
+margin-bottom: 5px;
+font-weight: 600;
+}
+
+.contactRight input {
+padding: 12px;
+border-radius: 6px;
+border: none;
+outline: none;
+font-size: 14px;
+margin-bottom: 10px;
+background: #1e293b;
+color: white;
+}
+
+.contactRight input::placeholder {
+color: #94a3b8;
+}
+
+
+.contactRight input[type="text"]:last-of-type {
+height: 100px;
+}
+
+
+.contactRight button {
+width: 100px;
+margin-top: 15px;
+padding: 12px;
+border: none;
+border-radius: 6px;
+background: #38bdf8;
+color: white;
+font-size: 16px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.contactRight button:hover {
+background: #0ea5e9;
+}
+
+
+@media (max-width: 768px) {
+.contactBody {
+grid-template-columns: 1fr;
+}
+
+.contactTitle h1 {
+font-size: 32px;
+}
+}

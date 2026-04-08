@@ -1,0 +1,57 @@
+
+.myservice {
+  width: 100%;
+  min-height: 100vh;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #0f172a, #1e293b); /* dark gradient background */
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.serviceTitle h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+  text-align: center;
+  background: linear-gradient(90deg, #06b6d4, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+.myservicesComponent {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  width: 100%;
+  max-width: 1200px;
+}
+
+
+@media (max-width: 1024px) {
+  .serviceTitle h1 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+  }
+
+  .myservicesComponent {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .serviceTitle h1 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+
+  .myservicesComponent {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+}
